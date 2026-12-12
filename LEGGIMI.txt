@@ -1,0 +1,7 @@
+PUBBLICAZIONE SU GITHUB PAGES
+1. Estrai tutto lo ZIP in una cartella. Apri index.html per una prova locale.
+2. Accedi a github.com e crea un repository pubblico chiamato musica.
+3. Nel repository scegli Add file > Upload files. Carica i file estratti e la cartella audio, non lo ZIP. Mantieni la struttura: index.html, style.css, player.js, tracks.js e audio/01.mp3 ... audio/11.mp3. Se necessario carica i file in piu gruppi. Premi Commit changes.
+4. Apri Settings > Pages. In Build and deployment scegli Deploy from a branch, branch main e cartella / (root). Premi Save.
+5. Attendi la pubblicazione. Il link sara https://TUONOME.github.io/musica/ (sostituisci TUONOME con il tuo username).
+I file audio saranno pubblicamente accessibili e scaricabili. Pubblica solo se possiedi i diritti necessari. Il sito non richiede SUNO. Su alcuni smartphone il volume dipende dai comandi fisici del dispositivo.
